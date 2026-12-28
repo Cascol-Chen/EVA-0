@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use EVA-0 in your research, please cite the paper below."
+title: "EVA-0"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Guohao
+  - family-names: Niu
+    given-names: Shuaicheng
+  - family-names: Li
+    given-names: Geng
+  - family-names: Zhang
+    given-names: Yunbei
+  - family-names: Shan
+    given-names: Shilin
+  - family-names: Miao
+    given-names: Chunyan
+  - family-names: Yang
+    given-names: Jianfei
+repository-code: "https://github.com/Cascol-Chen/EVA-0"
+url: "https://cascol-chen.github.io/EVA-0-project-page/"
+preferred-citation:
+  type: conference-paper
+  title: "EVA-0: Test-Time Model Evolution with Only Two Forward Passes per Sample"
+  authors:
+    - family-names: Chen
+      given-names: Guohao
+    - family-names: Niu
+      given-names: Shuaicheng
+    - family-names: Li
+      given-names: Geng
+    - family-names: Zhang
+      given-names: Yunbei
+    - family-names: Shan
+      given-names: Shilin
+    - family-names: Miao
+      given-names: Chunyan
+    - family-names: Yang
+      given-names: Jianfei
+  collection-title: "Advances in Neural Information Processing Systems"
+  conference:
+    name: "NeurIPS 2026"
+  year: 2026
+  url: "https://arxiv.org/abs/2605.18867"
