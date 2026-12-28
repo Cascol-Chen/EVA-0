@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="908" height="114" viewBox="0 0 908 114" role="img" aria-labelledby="title desc">
+  <title id="title">EVA-0 at a glance</title>
+  <desc id="desc">Two forward passes and no backward pass per image. With ViT-Base on Jetson Orin Nano, throughput is about 14 times that of FOA and peak memory is 2 MB above frozen inference.</desc>
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif; fill:#17212b}
+    .panel {fill:#ffffff;stroke:#d9e3ec}
+    .muted {fill:#526375}
+    .rule {stroke:#dfe7ef}
+    .track {fill:#eef3f7}
+    .bp {fill:#db704f}
+    .zo {fill:#507eaf}
+    .frozen {fill:#8696a6}
+    .ours {fill:#11796c}
+    .halo {fill:#d9f3ec}
+    .highlight {fill:#eff9f7;stroke:#bfe4dc}
+    @media (prefers-color-scheme:dark) {
+      text {fill:#edf4fa}
+      .panel {fill:#111b24;stroke:#344453}
+      .muted {fill:#b3c4d4}
+      .rule {stroke:#31404d}
+      .track {fill:#253442}
+      .bp {fill:#ff9878}
+      .zo {fill:#8ab7e9}
+      .frozen {fill:#93a4b5}
+      .ours {fill:#60d6bc}
+      .halo {fill:#134e46}
+      .highlight {fill:#102e30;stroke:#295a54}
+    }
+  </style>
+  <g transform="translate(0 0)" text-anchor="middle">
+    <rect width="217" height="113" x=".5" y=".5" rx="14" class="panel"/>
+    <text x="109" y="49" font-weight="700" font-size="43" letter-spacing="-1.5" class="ink">2</text>
+    <text x="109" y="77" font-weight="bold" font-size="16">Forward passes</text>
+    <text x="109" y="97" font-size="14.5" class="muted">per image</text>
+  </g>
+  <g transform="translate(230 0)" text-anchor="middle">
+    <rect width="217" height="113" x=".5" y=".5" rx="14" class="panel"/>
+    <text x="109" y="49" font-weight="700" font-size="43" letter-spacing="-1.5" class="ink">0</text>
+    <text x="109" y="77" font-weight="bold" font-size="16">Backward passes</text>
+    <text x="109" y="97" font-size="14.5" class="muted">per image</text>
+  </g>
+  <g transform="translate(460 0)" text-anchor="middle">
+    <rect width="217" height="113" x=".5" y=".5" rx="14" class="highlight"/>
+    <text x="109" y="49" font-weight="700" font-size="43" letter-spacing="-1.5" class="ours">14×</text>
+    <text x="109" y="77" font-weight="bold" font-size="16">Throughput</text>
+    <text x="109" y="97" font-size="14.5" class="muted">vs. FOA</text>
+  </g>
+  <g transform="translate(690 0)" text-anchor="middle">
+    <rect width="217" height="113" x=".5" y=".5" rx="14" class="highlight"/>
+    <text x="109" y="49" font-weight="700" font-size="43" letter-spacing="-1.5" class="ours">+2<tspan font-size="23" letter-spacing="-.5"> MB</tspan></text>
+    <text x="109" y="77" font-weight="bold" font-size="16">Peak memory</text>
+    <text x="109" y="97" font-size="14.5" class="muted">vs. frozen inference</text>
+  </g>
+</svg>

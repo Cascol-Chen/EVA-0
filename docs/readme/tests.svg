@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="30" viewBox="0 0 86 30" role="img" aria-label="GitHub Actions tests">
+  <rect width="86" height="30" rx="15" fill="#345d8a"/>
+  <g fill="none" stroke="white" stroke-width="1.5" stroke-linejoin="round">
+    <circle cx="20" cy="15" r="7"/>
+    <path d="M18.5 12l4.5 3-4.5 3z" fill="white"/>
+  </g>
+  <text x="34" y="19.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="white">Tests</text>
+</svg>

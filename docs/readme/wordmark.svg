@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 114" width="640" height="114" role="img" aria-labelledby="title desc">
+  <title id="title">EVA-0 · NeurIPS 2026</title>
+  <desc id="desc">Paired positive and negative probes surround the EVA-0 wordmark.</desc>
+  <style>
+    .ink {fill:#17212b}
+    .muted {stroke:#afbfca}
+    .plus {color:#d85c3c}
+    .minus {color:#3d6fa6}
+    .anchor {color:#198879}
+    @media (prefers-color-scheme:dark) {
+      .ink {fill:#edf4f6}
+      .muted {stroke:#536777}
+      .plus {color:#ff9676}
+      .minus {color:#8db7e6}
+      .anchor {color:#59cbba}
+    }
+  </style>
+  <g class="ink" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="321" y="18" font-size="17" font-weight="700" letter-spacing="2.4">NeurIPS 2026</text>
+    <path class="muted" d="M201 12h29m180 0h29" fill="none"/>
+  </g>
+  <g transform="translate(191 36)" class="ink" fill-rule="evenodd">
+    <path d="M0 0H47V12H14V28H44V40H14V56H48V68H0Z"/>
+    <path d="M50 0H65L83 52L101 0H116L91 68H75Z"/>
+    <path d="M104 68L130 0H146L172 68H157L152 54H124L119 68ZM128 42H148L138 14Z"/>
+    <rect x="175" y="32" width="25" height="11" rx="2" fill="currentColor" class="plus"/>
+    <path d="M231-1.5C249-1.5 259 12 259 34S249 69.5 231 69.5S203 56 203 34S213-1.5 231-1.5ZM231 11C222 11 217 19 217 34S222 57 231 57S245 49 245 34S240 11 231 11Z"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g class="plus" stroke="currentColor">
+      <path d="M12 87C64 87 74 26 127 26Q153 26 173 68" stroke-width="2"/>
+      <circle cx="127" cy="26" r="4.5" fill="currentColor"/>
+      <path d="M123 12h8m-4-4v8" stroke-width="1.8"/>
+    </g>
+    <g class="minus" stroke="currentColor">
+      <path d="M39 44C94 44 86 99 136 99Q158 99 173 68" stroke-width="2"/>
+      <circle cx="95" cy="79" r="4" fill="currentColor"/>
+      <path d="M80 85h8" stroke-width="1.8"/>
+    </g>
+    <path d="M10 68H169M470 68H629" class="muted" stroke-dasharray="2 5" stroke-width="1.6"/>
+    <g class="anchor" stroke="currentColor">
+      <circle cx="173" cy="68" r="5" fill="currentColor"/>
+      <circle cx="467" cy="68" r="5" fill="currentColor"/>
+      <path d="M467 68C510 68 506 27 547 27S580 91 627 91" stroke-width="2.2"/>
+      <path d="M467 68C503 68 503 99 537 99C570 99 583 44 604 44" stroke-width="1.6" opacity=".55"/>
+      <path d="M547 17V37M537 27H557" stroke-width="1.6"/>
+      <circle cx="547" cy="27" r="5" fill="currentColor"/>
+    </g>
+  </g>
+</svg>
